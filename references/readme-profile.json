@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 475｜Warm-White Shadow Facets: keeps the photograph and simplifies its subject and light-and-shadow into a negative-space geometric vector illustration on warm white. Unstroked hard-edge flat fills merge lit surfaces into the ground to mask overlapping layers, leaving only shadow facets and openings so volume and depth emerge from blank space. One hue follows the photo in a high-key, saturated monochrome stepped palette, clean and crisp against the bright ground. Weight rests low on the central axis, balanced diagonally as a small central cluster with wide margins, mostly empty space, no decoration and no lettering. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-475 or asks for negative-space shadow facets, unstroked monochrome flat fills or warm-white minimalism from a photo.",
+  "short_description": "暖白影面：把照片主体与光影收成暖白底上的单色阴影切面，受光面借留白显形",
+  "zh-CN": {
+    "name": "暖白影面",
+    "tagline": "把照片主体与光影收成暖白底上的单色阴影切面，受光面借留白显形。",
+    "look": "上半留着原照片，真实摄影的光影与画面都在。下半变成暖白底上的负空间几何矢量插画：提炼出照片的主体与光影，概括成精简块面，采用无描边的硬边平涂，让受光面直接并入暖白底色去遮挡背后的层次，只留下阴影切面与深色孔隙，借图底互生和格式塔闭合让体块与纵深从留白里显出来。色相随照片主色而变，高调明亮，只用高饱和的单色深浅阶梯，大片浅底与主色构成强对比，洁净通透，显得明朗、清冽而克制。视觉重心落在中轴偏下的位置，副形斜向配重成非对称均衡，整组图形收成下半中央的小簇，空白远多于图形，页边宽阔、不碰画边，疏朗不密排，空白处不加任何装饰，也不配任何文字。",
+    "traits": [
+      "暖白底负空间矢量",
+      "无描边硬边平涂",
+      "受光留白与阴影切面",
+      "高饱和单色阶梯",
+      "中央小簇无字大留白"
+    ],
+    "good": [
+      "明暗分界清楚、受光面明亮的单个主体：阳光里的白猫、草帽和长椅、强光下的柠檬或花瓶",
+      "体块简练、投影干脆的建筑与空间：日光下的白墙台阶、海边白屋、百叶窗光影里的椅子",
+      "色调单纯、动作舒展的人物或静物：蓝天下晾白布的人、桌上的茶杯与点心"
+    ],
+    "poor": [
+      "阴天平光或灰暗模糊、分不出亮面和阴影切面的照片",
+      "人物拥挤、招牌密布或细节琐碎、无法收成精简块面的杂乱场景",
+      "想勾出描边轮廓、画成多色渐变写实，或在空白处加装饰与文字的需求"
+    ]
+  },
+  "en": {
+    "name": "Warm-White Shadow Facets",
+    "tagline": "Simplifies your photo's subject and light into unstroked monochrome shadow facets on warm white.",
+    "look": "The upper half keeps the photograph as it was taken, preserving its true photographic light and detail. The lower half turns into a negative-space geometric vector illustration on a warm-white ground: the subject and its light-and-shadow are distilled into spare blocks with unstroked hard-edge flat fills, letting lit surfaces merge directly into the warm-white ground to mask overlapping layers, leaving only shadow facets and crisp dark openings so solid volume and depth emerge through figure-ground interplay and Gestalt closure. The hue follows the photograph in a high-key, saturated monochromatic stepped palette, where the expansive light ground forms crisp contrast with the main hue, clean and translucent, conveying a bright, cool, restrained feeling. Visual weight rests low on the central axis, counterweighted diagonally by secondary forms for asymmetric balance, gathered into a compact central cluster with far more empty space than graphic, wide margins on every side, nothing touching any edge, airy and uncrowded, with nothing decorative added and no lettering.",
+    "traits": [
+      "Warm-white negative-space vector",
+      "Unstroked hard-edge flat fills",
+      "Lit surfaces merged into ground",
+      "Saturated monochrome stepped hue",
+      "Small central cluster, no lettering"
+    ],
+    "good": [
+      "A single subject with bright lit surfaces and crisp shadows: a white cat in a sunbeam, a straw hat on a bench, sunlit lemons or a vase",
+      "Simple architectural forms and sharp shadows: a stepped white wall in sunlight, a coastal white chapel, a chair striped with window light",
+      "A person or still life with clean colour and open posture: someone hanging white sheets against blue sky, a teacup and saucer on a bright table"
+    ],
+    "poor": [
+      "Flat overcast lighting or murky low-contrast scenes where lit surfaces and shadow facets barely separate",
+      "Crowds, sign-filled streets, or cluttered views of tiny details that cannot reduce to spare geometric blocks",
+      "Requests for contour outlines, soft gradients, full multi-colour realism, decorative margins, or any lettering"
+    ]
+  },
+  "ja": {
+    "name": "暖白の切り影",
+    "tagline": "写真の主体と光影を、暖白の地の単色な影の切面にまとめ、光は余白に溶かします。",
+    "look": "上半分は元の写真のまま、撮られたときの光や質感がそのまま残ります。下半分は暖かい白の地の上に描く負空間の幾何ベクター挿絵になり、写真の主体と光影を簡潔な面へ絞って輪郭線のない硬い縁の平塗りで表し、光を受ける面を地の白に溶かして重なる層を隠し、影の切面と暗い開口だけを残すことで、図と地の呼応とゲシュタルト補完により立体感と奥行きを余白から立ち上げます。色相は写真に合わせて変わり、高い明度と鮮やかな単色の階調に絞り、広い浅い地と主色がくっきり対比して澄んで透き通り、明朗で清冽、控えめな印象になります。重心は中軸の下寄りに落ち、添える形が斜めに釣り合いを取る非対称の構成で、図形全体は下半分の中央に小さくまとまり、空白が図形よりはるかに広く、周囲の余白をたっぷり取って端には触れず、飾りも文字も入れません。",
+    "traits": [
+      "暖白地の負空間ベクター",
+      "輪郭線のない硬い平塗り",
+      "光面を溶かす影の切面",
+      "鮮やかな単色の階調",
+      "中央の小塊と文字なし余白"
+    ],
+    "good": [
+      "光と影の境目がはっきりした単体：日向の白猫、ベンチの麦わら帽子、強い光を浴びたレモンや花瓶",
+      "形が簡潔で影が鋭い建築や空間：日差しの中の白い段壁、海辺の白い礼拝堂、カーテンの影が落ちる椅子",
+      "色調がすっきりして姿勢の開いた人や静物：青空の下で白い布を干す人、明るい卓上のカップ"
+    ],
+    "poor": [
+      "曇り空の平らな光や薄暗い場面など、光面と影の境目が出ない写真",
+      "人混み、看板だらけの通り、細かい物が散らばり簡潔な面へまとめにくい画面",
+      "輪郭線やグラデーション、多色の写実描写、余白への飾りや文字入れを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "따뜻한 흰 그림자면",
+    "tagline": "사진 속 주체와 빛그림자를 따뜻한 흰 바탕 위의 단색 그림자 면으로 모아, 여백으로 부피를 드러냅니다.",
+    "look": "위쪽은 원래 사진 그대로 실제 촬영의 빛과 질감이 남습니다. 아래쪽은 따뜻한 흰 바탕 위의 네거티브 공간 기하 벡터 일러스트로, 사진의 주체와 빛그림자를 간결한 면으로 줄여 외곽선 없는 단단한 가장자리의 평칠로 표현하며, 빛을 받는 면은 바탕의 따뜻한 흰색에 그대로 합쳐 겹친 층을 가리고, 그림자 면과 어두운 틈만 남겨 도형과 바탕의 맞물림과 게슈탈트 완결로 부피와 깊이가 여백에서 드러나게 합니다. 색상은 사진에 따라 바뀌되 밝은 톤과 채도 높은 단색 계조에 고정되어, 넓은 옅은 바탕과 주조색이 또렷하게 대비되며 깨끗하고 투명해 명랑하고 서늘하면서도 절제된 느낌을 줍니다. 무게중심은 중심축 아래쪽에 실리고 보조 형태가 대각선으로 균형을 잡는 비대칭 구도이며, 전체 도형은 아래쪽 중앙의 작은 덩어리로 모여 여백이 도형보다 훨씬 넓고, 둘레 여백이 넉넉해 끝선에 닿지 않으며, 빈자리에는 장식도 글자도 넣지 않습니다.",
+    "traits": [
+      "따뜻한 흰 바탕 네거티브 벡터",
+      "외곽선 없는 단단한 평칠",
+      "빛면 생략과 그림자 면",
+      "고채도 단색 계조",
+      "중앙 작은 덩어리와 글자 없는 여백"
+    ],
+    "good": [
+      "명암 경계가 뚜렷하고 밝은 면이 살아 있는 단일 주체: 햇살 속 흰 고양이, 벤치 위 밀짚모자, 강한 빛을 받은 레몬이나 꽃병",
+      "덩어리가 단순하고 그림자가 또렷한 건축과 공간: 햇빛 아래 흰 계단 벽, 바닷가 흰 예배당, 커튼 그림자가 진 의자",
+      "색감이 맑고 자세가 트인 인물이나 정물: 파란 하늘 아래 흰 천을 너는 사람, 밝은 식탁 위의 커피잔"
+    ],
+    "poor": [
+      "흐린 날의 평평한 빛이나 어둡고 탁해 밝은 면과 그림자 면이 갈리지 않는 사진",
+      "사람이 몰린 장면, 간판이 빼곡한 거리, 잔물건이 흩어져 간결한 면으로 줄이기 어려운 화면",
+      "윤곽선이나 그라데이션, 여러 색의 사실적인 묘사, 여백 장식이나 글자를 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "ظلال البياض الدافئ",
+    "tagline": "يختزل موضوع الصورة وضوءها وظلها إلى مسطحات ظل أحادية اللون على بياض دافئ يبرز الحجم بالفراغ.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية الحقيقية كما هي بضوئها وتفاصيلها. يصير النصف السفلي رسماً هندسياً متجهياً للفضاء السلبي على أرضية بيضاء دافئة: يُصفّى موضوع الصورة وضوؤها وظلها إلى كتل مقتضبة بتلوين مسطح ذي حواف قاطعة بلا حدود مرسومة، فتندمج السطوح المضاءة في لون الأرضية وتحجب الطبقات المتراكبة، ولا يبقى إلا مقاطع الظل والفتحات الداكنة لتبرز الكتلة والعمق من الفراغ عبر تفاعل الشكل والأرضية والإغلاق الجشطالتي. يتغيّر اللون بحسب الصورة ضمن سلّم درجات أحادي اللون عالي الإضاءة ومشبّع، وتهيمن الأرضية الفاتحة في تباين حاد مع اللون الرئيس، بنقاء وشفافية وإحساس مشرق ومنعش ومتحفّظ. يرتكز الثقل البصري أسفل المحور الأوسط وتوازنه الأشكال الثانوية قطرياً في توازن غير متناظر، وتجتمع الأشكال كلها في عنقود صغير وسط النصف السفلي، حيث يفوق الفراغ الرسم بكثير، مع هوامش واسعة لا يلمس فيها شيء الحافة، متنفّسة غير مزدحمة، بلا أي زخرفة في الفراغ وبلا أي كتابة.",
+    "traits": [
+      "رسم متجهي للفضاء السلبي على أبيض دافئ",
+      "تلوين مسطح حاد بلا حدود",
+      "اندماج الضوء ومقاطع الظل",
+      "سلّم درجات أحادي اللون مشبّع",
+      "عنقود صغير في الوسط وفراغ بلا كتابة"
+    ],
+    "good": [
+      "عنصر واحد واضح الإضاءة والظل: قطة بيضاء في بقعة شمس، قبعة قش على مقعد، ليمون أو مزهرية في ضوء ساطع",
+      "عمارة بسيطة وظلال حادة: جدار أبيض متدرّج تحت الشمس، كنيسة بيضاء مطلّة على البحر، كرسي تخطّطه ظلال الستارة",
+      "شخص أو طبيعة صامتة بلون نقي وحركة منفتحة: امرأة تنشر ملاءات بيضاء أمام سماء زرقاء، فنجان قهوة على طاولة مضيئة"
+    ],
+    "poor": [
+      "إضاءة غائمة مسطحة أو لقطات معتمة ضعيفة التباين لا ينفصل فيها السطح المضاء عن مقطع الظل",
+      "الحشود أو الشوارع المليئة باللافتات أو المشاهد المزدحمة بالتفاصيل الدقيقة التي لا تُختزل إلى كتل بسيطة",
+      "طلب خطوط محيط، أو تدرّجات ناعمة، أو واقعية متعددة الألوان، أو زخرفة الفراغ، أو إضافة أي كتابة"
+    ]
+  }
+}
